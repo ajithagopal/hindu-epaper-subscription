@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="29" height="29" viewBox="0 0 29 29">
+  <g id="Group_13088" data-name="Group 13088" transform="translate(-1125 -186)">
+    <g id="Group_13037" data-name="Group 13037" transform="translate(1130 191)">
+      <g id="Group_959" data-name="Group 959">
+        <path id="Path_147" data-name="Path 147" d="M.324,7.922h.5a.226.226,0,0,0,.231-.256v-5.8c0-4.878,3.279-8.047,8.085-8.047s8.083,3.169,8.083,8.047v5.8a.226.226,0,0,0,.231.256h.5a.674.674,0,0,0,.69-.71V1.481a8.858,8.858,0,0,0-9.188-9.26H8.822A8.857,8.857,0,0,0-.364,1.481v5.73a.668.668,0,0,0,.688.71" transform="translate(0.364 7.779)"/>
+      </g>
+      <g id="Group_960" data-name="Group 960" transform="translate(0 12.401)">
+        <path id="Path_148" data-name="Path 148" d="M.324,2.562h.747a1.368,1.368,0,0,0,1.517-1.5v-3.6a1.368,1.368,0,0,0-1.517-1.5H.324a.757.757,0,0,0-.834.85v4.9a.754.754,0,0,0,.834.85" transform="translate(0.51 4.037)"/>
+      </g>
+      <g id="Group_961" data-name="Group 961" transform="translate(15.894 12.401)">
+        <path id="Path_149" data-name="Path 149" d="M.589,2.562h.747a.76.76,0,0,0,.842-.85v-4.9a.763.763,0,0,0-.842-.85H.589a1.368,1.368,0,0,0-1.517,1.5v3.6a1.368,1.368,0,0,0,1.517,1.5" transform="translate(0.928 4.037)"/>
+      </g>
+    </g>
+    <rect id="Rectangle_3110" data-name="Rectangle 3110" width="29" height="29" transform="translate(1125 186)" fill="none"/>
+  </g>
+</svg>

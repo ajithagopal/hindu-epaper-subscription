@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>ePaper The Hindu</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Faustina:wght@300;400;500;600;700;800&display=swap">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel='stylesheet' type='text/css' media='screen' href='./assets/css/epaper.css'>
+    <script src='./assets/js/main.js'></script>
+    <script src='./assets/js/'></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="./assets/images/th-epaper-logo.svg" alt="logo" />
+        </div>
+        <div class="navs">
+            <div class="hd-toggle">
+                <label>HD</label>
+                <div class="toggle-btn off">
+                    <div class="toggle-group">
+                        <label class="toggle-on">On</label>
+                        <label class="toggle-off">Off</label>
+                        <span class="toggle-handle"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="drop-down-item edition-selection hide-mobile">
+                <label class="edition">Edition: <span>Chennai</span></label>
+                <div class="drop-down-list">
+                    <ul class="list">
+                        <li class="active">Chennai</li>
+                        <li>Bangaluru</li>
+                        <li>Covai</li>
+                        <li>Delhi</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="drop-down-item paper-selection hide-mobile">
+                <label class="edition">Main paper</label>
+                <div class="drop-down-list">
+                    <ul class="list">
+                        <li class="active">Main paper</li>
+                        <li>paper</li>
+                        <li>paper</li>
+                        <li>paper</li>
+                    </ul>
+                </div>
+            </div>
+
+            <button class="btn calender-btn hide-mobile">15th April 2024</button>
+            <button class="btn profile-btn"><img src="./assets/images/profile-icon.svg" /></button>
+            <button class="btn menu-btn"><img src="./assets/images/menu-icon.svg" /></button>
+           
+
+
+        </div>
+    </header>
+    
+    <div class="myaccount-menus">
+        <ul class="menu-list">
+            <li class="logo">
+                <img src="./assets/images/th-epaper-logo.svg" > 
+            </li>
+            <li>Home</li>
+            <li>Search</li>
+            <li>LEARNING CORNER</li>
+            <li>SUBSCRIPTION</li>
+            <li>MOST POPULAR ARTICLES</li>
+            <li>Contact US</li>
+            <li>FAQ</li>
+            <li>TERMS AND CONDITIONS</li>
+            <li>PRIVACY POLICY</li>
+        </ul>
+    </div>
+
+    <div class="body-container">
+        <div class="left-panel">
+            <div class="paper-selection" id="paper-selection" style="display: block;">
+                <ul class="paper-section-list">
+                    <li><label class="open">Regional</label>
+                        <div class="pages" style="display: block;">
+                            <label>(Page A/1-3)</label>
+                            <ul class="page-list">
+                                <li class="selected"><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Edit</label>
+                        <div class="pages">
+                            <label>(Page A/1-3)</label>
+                            <ul class="page-list">
+                                <li class="selected"><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Foregin</label>
+                        <div class="pages">
+                            <label>(Page A/1-3)</label>
+                            <ul class="page-list">
+                                <li class="selected"><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Business</label>
+                        <div class="pages">
+                            <label>(Page A/1-3)</label>
+                            <ul class="page-list">
+                                <li class="selected"><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Sports</label>
+                        <div class="pages">
+                            <label>(Page A/1-3)</label>
+                            <ul class="page-list">
+                                <li class="selected"><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                                <li><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="article-selection" id="article-selection">
+                <ul class="article-section-list" >
+                    <li><label class="open">Regional</label>
+                        <div class="article-lists" style="display: block;">
+                            <ul class="article-list">
+                                <li class="selected">Government claim on oxygen-scarcity deaths is appalling, say experts</li>
+                                <li>Ukrainians defy deadline to surrender in Mariupol</li>
+                                <li>COVID-19 cases inch up in Delhi</li>
+                                <li>Retirement spree in SC may affect efforts to scale down pendency</li>
+                                <li>85 people arrested for violence in Hubballi over provocative post</li>
+                                <li>N. Sankar: A long innings of understated achievement ends</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Edit</label>
+                        <div class="article-lists">
+                            <ul class="article-list">
+                                <li>COVID-19 cases inch up in Delhi</li>
+                                <li>Retirement spree in SC may affect efforts to scale down pendency</li>
+                                <li>85 people arrested for violence in Hubballi over provocative post</li>
+                                <li>N. Sankar: A long innings of understated achievement ends</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Foregin</label>
+                        <div class="article-lists">
+                            <ul class="article-list">
+                                <li>Ukrainians defy deadline to surrender in Mariupol</li>
+                                <li>COVID-19 cases inch up in Delhi</li>
+                                <li>Retirement spree in SC may affect efforts to scale down pendency</li>
+                                <li>85 people arrested for violence in Hubballi over provocative post</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Business</label>
+                        <div class="article-lists">
+                            <ul class="article-list">
+                                <li>85 people arrested for violence in Hubballi over provocative post</li>
+                                <li>N. Sankar: A long innings of understated achievement ends</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Sports</label>
+                        <div class="article-lists">
+                            <ul class="article-list">
+                                <li>COVID-19 cases inch up in Delhi</li>
+                                <li>Retirement spree in SC may affect efforts to scale down pendency</li>
+                                <li>85 people arrested for violence in Hubballi over provocative post</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="viewport">
+            <button class="main btn nav-arrow left" disabled>
+                <img src="./assets/images/left-slide-arrow.svg" alt="Prev" />
+            </button>
+            <button class="main btn nav-arrow right">
+                <img src="./assets/images/right-slide-arrow.svg" alt="Next" />
+            </button>
+            <div class="paper" id="paper-view">
+                <div class="place-holder">
+                    <div class="paper-holder">
+                        <img src="./assets/images/paper1.jpg" />
+                    </div>
+                    <div class="paper-holder">
+                        <img src="./assets/images/paper1.jpg" />
+                    </div>
+                    <div class="paper-holder">
+                        <img src="./assets/images/paper1.jpg" />
+                    </div>
+                </div>
+            </div>
+        
+
+            <div class="article-view" id="article-view">
+                <button class="btn nav-arrow left" disabled><img src="./assets/images/left-slide-arrow.svg" alt="Prev"/></button>
+                <button class="btn nav-arrow right"><img src="./assets/images/right-slide-arrow.svg" alt="Next"/></button>
+                <div class="overlay">
+                    <div class="article">
+                        <div class="controls-header">
+                            <div class="btn-control">
+                                <button class="btn image-view-btn active">
+                                    <img src="./assets/images/image-view-icon-black.svg" alt=""><span class="text">IMAGE VIEW</span>
+                                    <span class="tool-tip">IMAGE VIEW</span>
+                                </button>
+                                <button class="btn text-view-btn ">
+                                    <img src="./assets/images/text-view-icon-black.svg" alt=""><span class="text">TEXT VIEW</span>
+                                    <span class="tool-tip">TEXT VIEW</span></button>
+                            </div>
+                            <div class="btn-control">
+                                <button class="btn reduce-font-btn">
+                                    <img src="./assets/images/reduce-font-icon.svg" alt="A-">
+                                    <span class="tool-tip">Font Size</span>
+                                </button>
+                                <button class="btn increase-font-btn">
+                                    <img src="./assets/images/increase-font-icon.svg" alt="A+">
+                                    <span class="tool-tip">Font Size</span>
+                                </button>
+                            </div>
+                            <div class="btn-control">
+                                <button class="btn audio-btn">
+                                    <img src="./assets/images/audio-icon.svg" alt="Audio">
+                                    <span class="tool-tip">Audio</span>
+                                </button>
+                            </div>
+                            <div class="btn-control">
+                                <button class="btn share-btn">
+                                    <img src="./assets/images/share-icon.svg" alt="Share">
+                                    <span class="tool-tip">Share</span>
+                                </button>
+                                <ul class="share-list">
+                                    <li class="copy-link">Copy link</li>
+                                    <li class="email">Email</li>
+                                    <li class="facebook">Facebook</li>
+                                    <li class="twitter">Twitter</li>
+                                    <li class="telegram">Telegram</li>
+                                    <li class="in">LinkedIn</li>
+                                    <li class="whatsapp">WhatsApp</li>
+                                </ul>
+                            </div>
+                            <div class="btn-control">
+                                <button class="btn book-mark-btn">
+                                    <img src="./assets/images/bookmark-icon.svg" alt="Bookmark">
+                                    <span class="tool-tip">Book Mark</span>
+                                </button>
+                                <div class="delete-tool-tip" >
+                                    <a class="cancel">SEE ALL</a>
+                                    <a class="delete">Remove</a>
+                                </div>
+                            </div>
+                            <div class="btn-control hide-mobile">
+                                <button class="btn print-btn">
+                                    <img src="./assets/images/print-btn-black-icon.svg" alt="Print">
+                                    <span class="tool-tip">Print</span></button>
+                            </div>
+                            <div class="btn-control hide-mobile">
+                                <button class="btn download-btn">
+                                    <img src="./assets/images/download-btn-icon-black.svg" alt="Download">
+                                    <span class="tool-tip">Download</span></button>
+                            </div>
+                            <div class="btn-control close">
+                                <button class="btn close-btn">
+                                    <img src="./assets/images/close-article-view-icoc.svg" alt="Close">
+                                    <span class="tool-tip">close</span></button>
+                            </div>
+                        </div>
+                        <div class="article-body">
+                            <div class="page-info">
+                                <div class="logo">
+                                    <img src="https://www.thehindu.com/theme/images/th-online/thehindu-logo.svg" alt="" />
+                                </div>
+                                <p class="page">Front <span>(Page M/1)</span></p>
+                                <p class="date"><span>Monday January 29, 2024</span></p>
+                                <p class="edition">International Edition</p>
+                            </div>
+                            <div class="paper-clip"  id="paper-clip">
+                                <div class="paper-clip-holder">
+                                    <img src="./assets/images//paper-clip.png" alt="">
+                                </div>
+                                <div class="paper-clip-holder">
+                                    <img src="./assets/images//paper-clip.png" alt="">
+                                </div>
+                                <div class="paper-clip-holder">
+                                    <img src="./assets/images//paper-clip.png" alt="">
+                                </div>
+                            </div>
+                            <div class="text-content" id="text-clip" style="display: none;">
+                            <div class="text-content-holder">
+                                <h1 class="title">Government claim on oxygen-scarcity deaths is appalling, say experts</h1>
+                                <h2 class="sub-title">COVID-19 death certification does not record lack of oxygen, says epidemiologist.</h2>
+                                <h4 class="by-line">BY MADHUR RAI CHOWDHURY</h4>
+                                <div class="article-picture">
+                                    <div class="picture">
+                                        <img src="./assets/images/light-box-img.png" alt="" />
+                                        <span class="expand-img"><img src="./assets/images/expand-img-icon.svg" alt=""></span>
+                                    </div>
+                                   
+                                    <p class="caption">TMC chief and West Bengal chief minister Mamata Banerjee’s first visit to Delhi after the central government’s decision to increase the BSF jurisdiction in Bengal from 15km to 50km. (REUTERS)</p>
+                                </div>
+                                <p>West Bengal Chief Minister and Trinamool Congress (TMC) chairperson Mamata Banerjee on Tuesday said the Bharatiya Janata Party (BJP) is in power at Centre due to lack of an alternative force. There was need to talk about setting up an alternative against the BJP.</p>
+
+                                <p>Ms. Banerjee was addressing an organisational meeting of her party. An alternative would be formed by different Opposition parties. “That day, your [BJP’s] house will come crumbling down. </p>
+                                
+                                <p>Some are saying that after winning in Uttar Pradesh, there will be a storm in Nabanna (West Bengal State Secretariat). If you bring a storm, be prepared for a tornado,” she stated.</p>
+                            </div>
+                            <br>
+                            <div class="text-content-holder">
+                                <h1 class="title">Government claim on oxygen-scarcity deaths is appalling, say experts</h1>
+                                <h2 class="sub-title">COVID-19 death certification does not record lack of oxygen, says epidemiologist.</h2>
+                                <h4 class="by-line">BY MADHUR RAI CHOWDHURY</h4>
+                                <div class="article-picture">
+                                    <div class="picture">
+                                        <img src="./assets/images/light-box-img.png" alt="" />
+                                        <span class="expand-img"><img src="./assets/images/expand-img-icon.svg" alt=""></span>
+                                    </div>
+                                   
+                                    <p class="caption">TMC chief and West Bengal chief minister Mamata Banerjee’s first visit to Delhi after the central government’s decision to increase the BSF jurisdiction in Bengal from 15km to 50km. (REUTERS)</p>
+                                </div>
+                                <p>West Bengal Chief Minister and Trinamool Congress (TMC) chairperson Mamata Banerjee on Tuesday said the Bharatiya Janata Party (BJP) is in power at Centre due to lack of an alternative force. There was need to talk about setting up an alternative against the BJP.</p>
+
+                                <p>Ms. Banerjee was addressing an organisational meeting of her party. An alternative would be formed by different Opposition parties. “That day, your [BJP’s] house will come crumbling down. </p>
+                                
+                                <p>Some are saying that after winning in Uttar Pradesh, there will be a storm in Nabanna (West Bengal State Secretariat). If you bring a storm, be prepared for a tornado,” she stated.</p>
+                            </div>
+                            <br>
+                            <div class="text-content-holder">
+                                <h1 class="title">Government claim on oxygen-scarcity deaths is appalling, say experts</h1>
+                                <h2 class="sub-title">COVID-19 death certification does not record lack of oxygen, says epidemiologist.</h2>
+                                <h4 class="by-line">BY MADHUR RAI CHOWDHURY</h4>
+                                <div class="article-picture">
+                                    <div class="picture">
+                                        <img src="./assets/images/light-box-img.png" alt="" />
+                                        <span class="expand-img"><img src="./assets/images/expand-img-icon.svg" alt=""></span>
+                                    </div>
+                                   
+                                    <p class="caption">TMC chief and West Bengal chief minister Mamata Banerjee’s first visit to Delhi after the central government’s decision to increase the BSF jurisdiction in Bengal from 15km to 50km. (REUTERS)</p>
+                                </div>
+                                <p>West Bengal Chief Minister and Trinamool Congress (TMC) chairperson Mamata Banerjee on Tuesday said the Bharatiya Janata Party (BJP) is in power at Centre due to lack of an alternative force. There was need to talk about setting up an alternative against the BJP.</p>
+
+                                <p>Ms. Banerjee was addressing an organisational meeting of her party. An alternative would be formed by different Opposition parties. “That day, your [BJP’s] house will come crumbling down. </p>
+                                
+                                <p>Some are saying that after winning in Uttar Pradesh, there will be a storm in Nabanna (West Bengal State Secretariat). If you bring a storm, be prepared for a tornado,” she stated.</p>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+                
+            </div>
+        </div>
+        <!-- Tools Bar starts -->
+        <div class="tool-bar">
+            <ul class="tool-list">
+                <li class="">
+                    <button class="btn default-view-btn active" data-viewport="paper-view" data-left-panel="paper-selection"><img src="./assets/images/default-view-icon.svg" /></button>
+                    <span class="tool-tip">DEFAULT VIEW</span>
+                </li>
+                <li class="">
+                    <button class="btn list-btn" data-viewport="paper-view" data-left-panel="paper-selection"><img src="./assets/images/list-view-icon.svg" /></button>
+                    <span class="tool-tip">LIST VIEW</span>
+                </li>
+                <li>
+                    <button class="btn article-btn" data-viewport="paper-view" data-left-panel="article-selection"><img src="./assets/images/article-list-icon.svg" /></button>
+                    <span class="tool-tip">ARTICLE LIST</span>
+                </li>
+                <li>
+                    <button class="btn scrubble-btn" data-viewport="paper-view" data-left-panel=""><img src="./assets/images/scrubble-view-icon.svg" /></button>
+                    <span class="tool-tip">SCRUBBLE VIEW</span>
+                </li>
+                <li>
+                    <button class="btn zoom-btn"><img src="./assets/images/zoom-in-icon.svg" /></button>
+                    <span class="tool-tip">ZOOM IN</span>
+                </li>
+                <li>
+                    <button class="btn zoom-btn"><img src="./assets/images/zoom-out-icon.svg" /></button>
+                    <span class="tool-tip">ZOOM out</span>
+                </li>
+                <li>
+                    <button class="btn fit-width-btn"><img src="./assets/images/fit-to-width-icon.svg" /></button>
+                    <span class="tool-tip">FIT TO WIDTH</span>
+                </li>
+                <li>
+                    <button class="btn expand-btn"><img src="./assets/images/expand-icon.svg" /></button>
+                    <span class="tool-tip">expand</span>
+                </li>
+                <li>
+                    <button class="btn download-btn"><img src="./assets/images/download-icon.svg" /></button>
+                    <span class="tool-tip">download</span>
+                </li>
+                <li>
+                    <button class="btn crop-btn" disabled><img src="./assets/images/crop-icon.svg" /></button>
+                    <span class="tool-tip">crop</span>
+                </li>
+            </ul>
+        </div>
+        <!-- Tools Bar ends -->
+
+        <!-- List View box -->
+        <div class="list-view-box" id="toggleDownload">
+            <button class="btn close-btn"><img src="./assets/images/popup-close-btn.svg" alt="Close"/></button>
+            <div class="print-download-btns">
+                <div class="flex-center">
+                    <button class="btn print-btn"><img src="./assets/images/print-btn-icon.svg" alt=""/>Print</button>
+                    <button class="btn download-btn"><img src="./assets/images/download-btn-icon.svg" alt=""/>Download</button>
+                </div>
+                
+            </div>
+            <div class="paper-selection" id="paper-selection" style="display: block;">
+                
+                 <ul class="paper-section-list download">
+                    <li><label class="open">Regional <span>(Page A/1-3)</span></label>
+                        <div class="pages">
+                            <ul class="page-list">
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Edit <span>(Page A/4-6)</span></label>
+                        <div class="pages">
+                            <ul class="page-list">
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Foregin <span>(Page A/7-11)</span></label>
+                        <div class="pages">
+                            <ul class="page-list">
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Business <span>(Page A/12-16)</span></label>
+                        <div class="pages">
+                            <ul class="page-list">
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>Sports <span>(Page A/17-20)</span></label>
+                        <div class="pages">
+                            <ul class="page-list">
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <label>National <span>(Page A/17-20)</span></label>
+                        <div class="pages">
+                            <ul class="page-list">
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                                <li class="page-item"><img src="./assets/images/page-list.png" /></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Light Box -->
+        <div class="light-box">
+            <div class="container">
+                <button class="btn close-btn"><img src="./assets/images/light-box-close-icon.svg" alt="Close"/></button>
+                <button class="btn nav-arrow left" disabled><img src="./assets/images/left-slide-arrow.svg" alt="Prev"/></button>
+                <button class="btn nav-arrow right"><img src="./assets/images/right-slide-arrow.svg" alt="Next"/></button>
+                 <div class="content">
+                    <div class="content-place-holder">
+                        <div class="content-image-holder">
+                            <img src="./assets/images/light-box-img.png" alt="" />
+                            <p class="caption">TMC chief and West Bengal chief minister Mamata Banerjee’s first visit to Delhi after the central government’s decision to increase the BSF jurisdiction in Bengal from 15km to 50km. (REUTERS)</p>
+                        </div>
+                        <div class="content-image-holder">
+                            <img src="./assets/images/light-box-img.png" alt="" />
+                            <p class="caption">TMC chief and West Bengal chief minister Mamata Banerjee’s first visit to Delhi after the central government’s decision to increase the BSF jurisdiction in Bengal from 15km to 50km. (REUTERS)</p>
+                        </div>
+                        <div class="content-image-holder">
+                            <img src="./assets/images/light-box-img.png" alt="" />
+                            <p class="caption">TMC chief and West Bengal chief minister Mamata Banerjee’s first visit to Delhi after the central government’s decision to increase the BSF jurisdiction in Bengal from 15km to 50km. (REUTERS)</p>
+                        </div>
+                    </div>
+                 </div>
+                
+
+            </div>
+        </div>
+
+        <!-- Bottom Page List  -->
+        <div class="bottom-list-view-box">
+            <div class="tools-menu show-mobile">
+                <button class="tools-menu-btn"><img src="./assets/images/tool-box-menu-icon.svg" /></button>
+                <ul class="tool-list">
+                    <li class="">
+                        <button class="btn download-btn"><img src="./assets/images/print-btn-black-icon.svg" /></button>
+                    </li>
+                    <li>
+                        <button class="btn download-btn"><img src="./assets/images/download-btn-icon-black.svg" /></button>
+                    </li>
+                    <li class="">
+                        <button class="btn list-btn"><img src="./assets/images/list-view-black-icon.svg" /></button>
+                    </li>
+                    <li>
+                        <button class="btn crop-btn"><img src="./assets/images/crop-black-icon.svg" /></button>
+                    </li>
+                </ul>
+            </div>
+            <div class="pages">
+                <button class="bottom-pages-left btn nav-arrow left"><img src="./assets/images/left-slide-arrow.svg" alt="Prev"/></button>
+                <label>Front</label>
+                <button class="bottom-pages-right btn nav-arrow right"><img src="./assets/images/right-slide-arrow.svg" alt="Next"/></button>
+                <div class="pages-holder">
+                    <ul class="page-list">
+                        <li class="selected"><img src="./assets/images/page-list.png"><label>A/1</label></li>
+                        <li><img src="./assets/images/page-list.png"><label>A/2</label></li>
+                        <li><img src="./assets/images/page-list.png"><label>A/3</label></li>
+                        <li><img src="./assets/images/page-list.png"><label>A/4</label></li>
+                        <li><img src="./assets/images/page-list.png"><label>A/5</label></li>
+                        <li><img src="./assets/images/page-list.png"><label>A/6</label></li>
+                        <li><img src="./assets/images/page-list.png"><label>A/7</label></li>
+                        <li><img src="./assets/images/page-list.png"><label>A/8</label></li>
+                        <li><img src="./assets/images/page-list.png"><label>A/9</label></li>
+                        <li><img src="./assets/images/page-list.png"><label>A/10</label></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="article-lists show-mobile">
+                <ul class="article-list">
+                    <li>Government claim on oxygen-scarcity deaths is appalling, say experts</li>
+                    <li>Ukrainians defy deadline to surrender in Mariupol</li>
+                    <li>COVID-19 cases inch up in Delhi</li>
+                    <li>Retirement spree in SC may affect efforts to scale down pendency</li>
+                    <li>85 people arrested for violence in Hubballi over provocative post</li>
+                    <li>N. Sankar: A long innings of understated achievement ends</li>
+                </ul>
+            </div>
+        </div>
+
+
+
+    </div>
+
+
+    <!-- Bottom Page List  -->
+    <!-- <div class="bottom-list-view-box mobile">
+        <div class="tools-menu">
+            <button class="tools-menu-btn"><img src="./assets/images/tool-box-menu-icon.svg" /></button>
+            <ul class="tool-list">
+                <li class="">
+                    <button class="btn list-btn"><img src="./assets/images/print-btn-black-icon.svg" /></button>
+                </li>
+                <li>
+                    <button class="btn download-btn"><img src="./assets/images/download-btn-icon-black.svg" /></button>
+                </li>
+                <li class="">
+                    <button class="btn list-btn"><img src="./assets/images/list-view-black-icon.svg" /></button>
+                </li>
+                <li>
+                    <button class="btn crop-btn"><img src="./assets/images/crop-black-icon.svg" /></button>
+                </li>
+            </ul>
+        </div>
+        <div class="pages">
+            <button class="btn nav-arrow left"><img src="./assets/images/left-slide-arrow.svg" alt="Prev"/></button>
+            <label>Front</label>
+            <button class="btn nav-arrow right"><img src="./assets/images/right-slide-arrow.svg" alt="Next"/></button>
+            <ul class="page-list">
+                <li class="selected"><img src="./assets/images/page-list.png"><label>A/1</label></li>
+                <li><img src="./assets/images/page-list.png"><label>A/2</label></li>
+                <li><img src="./assets/images/page-list.png"><label>A/3</label></li>
+                <li><img src="./assets/images/page-list.png"><label>A/4</label></li>
+                <li><img src="./assets/images/page-list.png"><label>A/5</label></li>
+                <li><img src="./assets/images/page-list.png"><label>A/6</label></li>
+                <li><img src="./assets/images/page-list.png"><label>A/7</label></li>
+                <li><img src="./assets/images/page-list.png"><label>A/8</label></li>
+                <li><img src="./assets/images/page-list.png"><label>A/9</label></li>
+                <li><img src="./assets/images/page-list.png"><label>A/10</label></li>
+            </ul>
+        </div>
+        <div class="article-lists">
+            <ul class="article-list">
+                <li>Government claim on oxygen-scarcity deaths is appalling, say experts</li>
+                <li>Ukrainians defy deadline to surrender in Mariupol</li>
+                <li>COVID-19 cases inch up in Delhi</li>
+                <li>Retirement spree in SC may affect efforts to scale down pendency</li>
+                <li>85 people arrested for violence in Hubballi over provocative post</li>
+                <li>N. Sankar: A long innings of understated achievement ends</li>
+            </ul>
+        </div>
+    </div> -->
+    
+
+
+</body>
+
+</html>
